@@ -13,7 +13,7 @@ juce_add_plugin(NULLFILL
     BUNDLE_ID "audio.leonelfeijoo.nullfill"
     PLUGIN_MANUFACTURER_CODE LFei
     PLUGIN_CODE NfL1
-    PRODUCT_NAME "NULL//FILL"
+    PRODUCT_NAME "NULLFILL"
     DESCRIPTION "An autonomous silence-only vocal mutation laboratory"
     FORMATS VST3 Standalone
     VST3_CATEGORIES Fx
